@@ -1,0 +1,5 @@
+node_modules/
+guide.local.json
+.paused
+*.log
+cache.local.json

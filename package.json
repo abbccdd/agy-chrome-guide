@@ -1,0 +1,15 @@
+{
+  "name": "agy-chrome-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "dependencies": {
+    "chrome-devtools-mcp": "1.16.0"
+  }
+}
